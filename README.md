@@ -1,3 +1,3 @@
-# Tarkvaraarendus AI ajastul
+# Esimene-repo
 esimene repo, tarkvaraarendus
 jah
